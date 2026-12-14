@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <PublishSingleFile>true</PublishSingleFile>
+    <EnableSingleFileAnalyzer>false</EnableSingleFileAnalyzer>
+    <SelfContained>false</SelfContained>
+    <DebugType>none</DebugType>
+    <AssemblyName>Caldas</AssemblyName>
+    <Version>1.0.0</Version>
+    <Product>Caldas Launcher</Product>
+    <ApplicationIcon>Mark.ico</ApplicationIcon>
+    <NuGetAudit>false</NuGetAudit>
+    <PathMap>$(MSBuildProjectDirectory)=/caldas</PathMap>
+  </PropertyGroup>
+  <ItemGroup>
+    <Resource Include="Drive.png" />
+    <Resource Include="Mark.ico" />
+  </ItemGroup>
+</Project>
